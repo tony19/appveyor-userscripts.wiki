@@ -1,4 +1,4 @@
-A userscript that adds timestamps to each line in the build console.
+A userscript that adds timestamps to each line in the build console. Lines that exceed 3 seconds from previous line are marked with a red timestamp.
 
 ## Screenshot
 
