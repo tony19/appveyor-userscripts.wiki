@@ -1,3 +1,3 @@
 Go to specific userscript page:
 
- * [Console Timestamps]
+ * [Console Timestamps]()
