@@ -8,4 +8,4 @@ A userscript that adds timestamps to each line in the build console. Lines that 
 
 ### Version 0.5
 
- * Initial commit
+ * Initial release
